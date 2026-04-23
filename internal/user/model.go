@@ -7,7 +7,7 @@ type User struct {
 	CreatedAt string `json:"created_at"`
 }
 
-type Request struct {
+type RequestData struct {
 	Name  string `json:"name"`
 	Email string `json:"email"`
 }
